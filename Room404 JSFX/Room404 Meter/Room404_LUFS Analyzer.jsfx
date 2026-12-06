@@ -1,6 +1,5 @@
 // @version 1.0.0
 // @author Minseok Bang
-// @noindex true
 
 desc: Room404_LUFS Analyzer
 options: gmem=Room404_LUFS_Shared
