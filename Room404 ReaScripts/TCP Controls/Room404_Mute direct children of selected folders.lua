@@ -1,4 +1,6 @@
 -- @description Room404_Mute direct children of selected folders
+-- @version 1.0.0
+-- @author Minseok Bang
 -- Mute only immediate folder children. No freeze/unfreeze commands are run.
 -- Multiple selected folders are supported; each one's direct children are affected.
 local project = 0

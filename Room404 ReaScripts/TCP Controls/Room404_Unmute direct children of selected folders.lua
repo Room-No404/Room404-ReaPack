@@ -1,4 +1,6 @@
 -- @description Room404_Unmute direct children of selected folders
+-- @version 1.0.0
+-- @author Minseok Bang
 -- Unmute only immediate folder children. No freeze/unfreeze commands are run.
 -- This sets mute OFF; it does not restore a previously saved mute state.
 -- Multiple selected folders are supported; each one's direct children are affected.
