@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<index version="1" name="Room404 JSFX" commit="a154831e5f24a67e2d344ee379e5f6652b65232d">
+  <category name="Room404 Meter">
+    <reapack name="Room404_LUFS Analyzer.jsfx" type="effect">
+      <version name="1.0.0" author="Minseok Bang" time="2026-12-06T10:38:47Z">
+        <source>https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/a154831e5f24a67e2d344ee379e5f6652b65232d/Room404%20JSFX/Room404%20Meter/Room404_LUFS%20Analyzer.jsfx</source>
+      </version>
+    </reapack>
+  </category>
+</index>
