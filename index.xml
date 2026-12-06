@@ -67,11 +67,6 @@
     </reapack>
   </category>
   <category name="Room404 ReaScripts/TCP Controls">
-    <reapack name="Room404_Mute direct children of selected folders.lua" type="script" desc="Room404_Mute direct children of selected folders">
-      <version name="1.0.0" author="Minseok Bang" time="2026-12-06T10:27:56Z">
-        <source main="main">https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/08b39939b053ae66db95d88cae68d12d4c733f3f/Room404%20ReaScripts/TCP%20Controls/Room404_Mute%20direct%20children%20of%20selected%20folders.lua</source>
-      </version>
-    </reapack>
     <reapack name="Room404_Send selected track to new track.lua" type="script" desc="Room404_Send selected track to new track">
       <version name="1.1.0" author="Minseok Bang" time="2026-12-06T10:18:56Z">
         <source main="main">https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/08b39939b053ae66db95d88cae68d12d4c733f3f/Room404%20ReaScripts/TCP%20Controls/Room404_Send%20selected%20track%20to%20new%20track.lua</source>
@@ -85,11 +80,6 @@
     <reapack name="Room404_Toggle record arm MIDI.lua" type="script" desc="Room404_Toggle record arm MIDI">
       <version name="1.0.0" author="Minseok Bang" time="2026-12-06T10:18:56Z">
         <source main="main">https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/08b39939b053ae66db95d88cae68d12d4c733f3f/Room404%20ReaScripts/TCP%20Controls/Room404_Toggle%20record%20arm%20MIDI.lua</source>
-      </version>
-    </reapack>
-    <reapack name="Room404_Unmute direct children of selected folders.lua" type="script" desc="Room404_Unmute direct children of selected folders">
-      <version name="1.0.0" author="Minseok Bang" time="2026-12-06T10:27:56Z">
-        <source main="main">https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/08b39939b053ae66db95d88cae68d12d4c733f3f/Room404%20ReaScripts/TCP%20Controls/Room404_Unmute%20direct%20children%20of%20selected%20folders.lua</source>
       </version>
     </reapack>
   </category>
