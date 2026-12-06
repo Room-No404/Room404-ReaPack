@@ -2,6 +2,8 @@
 -- @version 1.0.0
 -- @author Minseok Bang
 -- @requires ReaImGui v1.0.0
+-- @provides
+--   [effect] ../../Room404 JSFX/Room404 Meter/Room404_LUFS Analyzer.jsfx
 
 local CONFIG = {
     WIN_W      = 550,           -- Window base width
