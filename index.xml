@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<index version="1" name="Room404-ReaPack" commit="9ca9485184065a554f6ae3e48f321bde7813168b">
+  <category name="Room404 ReaScripts/Bounce">
+    <reapack name="Room404_Bounce to track 1 - Render selected items.lua" type="script" desc="Room404_Bounce to track 1 - Render selected items">
+      <version name="1.0.2" author="Minseok Bang" time="2026-12-06T10:18:56Z">
+        <source main="main">https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/66c11ee6824cfafbc1a1c3163740c748ff21f41b/Room404%20ReaScripts/Bounce/Room404_Bounce%20to%20track%201%20-%20Render%20selected%20items.lua</source>
+      </version>
+    </reapack>
+    <reapack name="Room404_Bounce to track 1 - Restore selected items.lua" type="script" desc="Room404_Bounce to track 1 - Restore selected items">
+      <version name="1.0.2" author="Minseok Bang" time="2026-12-06T10:18:56Z">
+        <source main="main">https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/66c11ee6824cfafbc1a1c3163740c748ff21f41b/Room404%20ReaScripts/Bounce/Room404_Bounce%20to%20track%201%20-%20Restore%20selected%20items.lua</source>
+      </version>
+    </reapack>
+  </category>
+  <category name="Room404 ReaScripts/Freeze">
+    <reapack name="Room404_Freeze to mono and mute direct children (preserve mute states).lua" type="script" desc="Room404_Freeze to mono and mute direct children (preserve mute states)">
+      <version name="1.0.5" author="Minseok Bang" time="2026-12-06T10:18:56Z">
+        <source main="main">https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/66c11ee6824cfafbc1a1c3163740c748ff21f41b/Room404%20ReaScripts/Freeze/Room404_Freeze%20to%20mono%20and%20mute%20direct%20children%20(preserve%20mute%20states).lua</source>
+      </version>
+    </reapack>
+    <reapack name="Room404_Freeze to mono and mute direct children.lua" type="script" desc="Room404_Freeze to mono and mute direct children">
+      <version name="1.0.5" author="Minseok Bang" time="2026-12-06T10:18:56Z">
+        <source main="main">https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/66c11ee6824cfafbc1a1c3163740c748ff21f41b/Room404%20ReaScripts/Freeze/Room404_Freeze%20to%20mono%20and%20mute%20direct%20children.lua</source>
+      </version>
+    </reapack>
+    <reapack name="Room404_Freeze to stereo and mute direct children (preserve mute states).lua" type="script" desc="Room404_Freeze to stereo and mute direct children (preserve mute states)">
+      <version name="1.0.5" author="Minseok Bang" time="2026-12-06T10:18:56Z">
+        <source main="main">https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/66c11ee6824cfafbc1a1c3163740c748ff21f41b/Room404%20ReaScripts/Freeze/Room404_Freeze%20to%20stereo%20and%20mute%20direct%20children%20(preserve%20mute%20states).lua</source>
+      </version>
+    </reapack>
+    <reapack name="Room404_Freeze to stereo and mute direct children.lua" type="script" desc="Room404_Freeze to stereo and mute direct children">
+      <version name="1.0.5" author="Minseok Bang" time="2026-12-06T10:18:56Z">
+        <source main="main">https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/66c11ee6824cfafbc1a1c3163740c748ff21f41b/Room404%20ReaScripts/Freeze/Room404_Freeze%20to%20stereo%20and%20mute%20direct%20children.lua</source>
+      </version>
+    </reapack>
+    <reapack name="Room404_Unfreeze and unmute direct children (preserve mute states).lua" type="script" desc="Room404_Unfreeze and unmute direct children (preserve mute states)">
+      <version name="1.0.5" author="Minseok Bang" time="2026-12-06T10:18:56Z">
+        <source main="main">https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/66c11ee6824cfafbc1a1c3163740c748ff21f41b/Room404%20ReaScripts/Freeze/Room404_Unfreeze%20and%20unmute%20direct%20children%20(preserve%20mute%20states).lua</source>
+      </version>
+    </reapack>
+    <reapack name="Room404_Unfreeze and unmute direct children.lua" type="script" desc="Room404_Unfreeze and unmute direct children">
+      <version name="1.0.5" author="Minseok Bang" time="2026-12-06T10:18:56Z">
+        <source main="main">https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/66c11ee6824cfafbc1a1c3163740c748ff21f41b/Room404%20ReaScripts/Freeze/Room404_Unfreeze%20and%20unmute%20direct%20children.lua</source>
+      </version>
+    </reapack>
+  </category>
+  <category name="Room404 ReaScripts/Item Properties">
+    <reapack name="Room404_Mini Item Properties.lua" type="script" desc="Room404_Mini Item Properties">
+      <version name="1.0.4" author="Minseok Bang" time="2026-12-06T10:18:56Z">
+        <source main="main">https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/66c11ee6824cfafbc1a1c3163740c748ff21f41b/Room404%20ReaScripts/Item%20Properties/Room404_Mini%20Item%20Properties.lua</source>
+      </version>
+    </reapack>
+  </category>
+  <category name="Room404 ReaScripts/Renamer">
+    <reapack name="Room404_Track and Item Rename.lua" type="script" desc="Room404_ReNamer">
+      <version name="2.0.1" author="Minseok Bang" time="2026-12-06T10:18:56Z">
+        <source main="main">https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/66c11ee6824cfafbc1a1c3163740c748ff21f41b/Room404%20ReaScripts/Renamer/Room404_Track%20and%20Item%20Rename.lua</source>
+      </version>
+    </reapack>
+  </category>
+  <category name="Room404 ReaScripts/Room404 Meter">
+    <reapack name="Room404_LUFS Meter.lua" type="script" desc="Room404_LUFS Meter">
+      <version name="1.0.0" author="Minseok Bang" time="2026-12-06T10:27:56Z">
+        <source main="main">https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/9ca9485184065a554f6ae3e48f321bde7813168b/Room404%20ReaScripts/Room404%20Meter/Room404_LUFS%20Meter.lua</source>
+        <source type="effect" file="../../Room404 JSFX/Room404 Meter/Room404_LUFS Analyzer.jsfx">https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/9ca9485184065a554f6ae3e48f321bde7813168b/Room404%20JSFX/Room404%20Meter/Room404_LUFS%20Analyzer.jsfx</source>
+      </version>
+    </reapack>
+  </category>
+  <category name="Room404 ReaScripts/TCP Controls">
+    <reapack name="Room404_Mute direct children of selected folders.lua" type="script" desc="Room404_Mute direct children of selected folders">
+      <version name="1.0.0" author="Minseok Bang" time="2026-12-06T10:27:56Z">
+        <source main="main">https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/9ca9485184065a554f6ae3e48f321bde7813168b/Room404%20ReaScripts/TCP%20Controls/Room404_Mute%20direct%20children%20of%20selected%20folders.lua</source>
+      </version>
+    </reapack>
+    <reapack name="Room404_Send selected track to new track.lua" type="script" desc="Room404_Send selected track to new track">
+      <version name="1.1.0" author="Minseok Bang" time="2026-12-06T10:18:56Z">
+        <source main="main">https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/66c11ee6824cfafbc1a1c3163740c748ff21f41b/Room404%20ReaScripts/TCP%20Controls/Room404_Send%20selected%20track%20to%20new%20track.lua</source>
+      </version>
+    </reapack>
+    <reapack name="Room404_Toggle exclusive solo.lua" type="script" desc="Room404_Toggle exclusive solo">
+      <version name="1.0.0" author="Minseok Bang" time="2026-12-06T10:18:56Z">
+        <source main="main">https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/66c11ee6824cfafbc1a1c3163740c748ff21f41b/Room404%20ReaScripts/TCP%20Controls/Room404_Toggle%20exclusive%20solo.lua</source>
+      </version>
+    </reapack>
+    <reapack name="Room404_Toggle record arm MIDI.lua" type="script" desc="Room404_Toggle record arm MIDI">
+      <version name="1.0.0" author="Minseok Bang" time="2026-12-06T10:18:56Z">
+        <source main="main">https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/66c11ee6824cfafbc1a1c3163740c748ff21f41b/Room404%20ReaScripts/TCP%20Controls/Room404_Toggle%20record%20arm%20MIDI.lua</source>
+      </version>
+    </reapack>
+    <reapack name="Room404_Unmute direct children of selected folders.lua" type="script" desc="Room404_Unmute direct children of selected folders">
+      <version name="1.0.0" author="Minseok Bang" time="2026-12-06T10:27:56Z">
+        <source main="main">https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/9ca9485184065a554f6ae3e48f321bde7813168b/Room404%20ReaScripts/TCP%20Controls/Room404_Unmute%20direct%20children%20of%20selected%20folders.lua</source>
+      </version>
+    </reapack>
+  </category>
+  <category name="Room404 ReaScripts/TCP Management">
+    <reapack name="Room404_Insert new track below selected track (same color).lua" type="script" desc="Room404_Insert new track below selected track (same color)">
+      <version name="1.1.0" author="Minseok Bang" time="2026-12-06T10:18:56Z">
+        <source main="main">https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/66c11ee6824cfafbc1a1c3163740c748ff21f41b/Room404%20ReaScripts/TCP%20Management/Room404_Insert%20new%20track%20below%20selected%20track%20(same%20color).lua</source>
+      </version>
+    </reapack>
+    <reapack name="Room404_Move selected tracks into new folder.lua" type="script" desc="Room404_Move selected tracks into new folder">
+      <version name="1.0.0" author="Minseok Bang" time="2026-12-06T10:18:56Z">
+        <source main="main">https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/66c11ee6824cfafbc1a1c3163740c748ff21f41b/Room404%20ReaScripts/TCP%20Management/Room404_Move%20selected%20tracks%20into%20new%20folder.lua</source>
+      </version>
+    </reapack>
+    <reapack name="Room404_Select track of selected item.lua" type="script" desc="Room404_Select track of selected item">
+      <version name="1.0.0" author="Minseok Bang" time="2026-12-06T10:18:56Z">
+        <source main="main">https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/66c11ee6824cfafbc1a1c3163740c748ff21f41b/Room404%20ReaScripts/TCP%20Management/Room404_Select%20track%20of%20selected%20item.lua</source>
+      </version>
+    </reapack>
+  </category>
+</index>
