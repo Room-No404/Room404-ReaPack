@@ -100,4 +100,11 @@
       </version>
     </reapack>
   </category>
+  <category name="Room404 ReaScripts/Toolbar">
+    <reapack name="Room404_Take Volume Envelope - Toggle.lua" type="script" desc="Room404_Take Volume Envelope - Toggle">
+      <version name="1.0.1" author="Minseok Bang" time="2026-12-09T12:18:59Z">
+        <source main="main">https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/main/Room404%20ReaScripts/Toolbar/Room404_Take%20Volume%20Envelope%20-%20Toggle.lua</source>
+      </version>
+    </reapack>
+  </category>
 </index>
