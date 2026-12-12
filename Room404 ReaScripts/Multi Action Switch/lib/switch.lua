@@ -46,11 +46,23 @@ local function validate_action(id)
   return name
 end
 
+function M.toggle_state(id, name)
+  -- Take Volume Envelope publishes its toolbar state only after its first run.
+  -- Read the same per-project session flag that its own toggle uses.
+  local script = name:gsub("^Script:%s*", ""):gsub("%.lua$", "")
+  if script == "Room404_Take Volume Envelope - Toggle" then
+    local project = r.EnumProjects(-1, "")
+    if not project then return -1 end
+    return r.HasExtState("Room404_TakeVolumeEnvelope", "enabled:" .. tostring(project)) and 1 or 0
+  end
+  return r.GetToggleCommandStateEx(0, id)
+end
+
 local function inspect(id, mode)
   local name, err = validate_action(id)
   if not name then return nil, err end
   if mode == "Action" then return true end
-  local value = r.GetToggleCommandStateEx(0, id)
+  local value = M.toggle_state(id, name)
   if value == 0 or value == 1 then return value end
   return nil, "This action does not report an on/off state: " .. name
 end
@@ -120,7 +132,8 @@ function M.run(slot)
     if r.EnumProjects(-1, "") ~= project then return end
     local failed = {}
     for _, id in ipairs(ids) do
-      if r.GetToggleCommandStateEx(0, id) ~= target then failed[#failed + 1] = M.name(id) end
+      local name = M.name(id)
+      if M.toggle_state(id, name) ~= target then failed[#failed + 1] = name end
     end
     if #failed > 0 and r.time_precise() < deadline then return r.defer(verify) end
     local confirmed = #failed == 0

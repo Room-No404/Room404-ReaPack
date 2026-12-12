@@ -1,5 +1,5 @@
 -- @description Room404_Multi Action Switch Settings
--- @version 1.0.0
+-- @version 1.0.1
 -- @author Minseok Bang
 -- @requires ReaImGui (API 0.10)
 -- @provides
@@ -240,7 +240,7 @@ local function draw_members(members, mode)
     if toggle then
       ImGui.TableNextColumn(ctx)
       if states[id] == nil then
-        states[id] = id > 0 and r.GetToggleCommandStateEx(0, id) or -1
+        states[id] = id > 0 and switch.toggle_state(id, name) or -1
       end
       local state = states[id]
       ImGui.TextColored(ctx, state == 1 and accent or 0xDDDDDDFF,

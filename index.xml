@@ -54,6 +54,14 @@
   <category name="Room404 ReaScripts/Multi Action Switch">
     <reapack name="Room404_Multi Action Switch Settings.lua" type="script" desc="Room404_Multi Action Switch">
       <version name="1.0.0" author="Minseok Bang" time="2026-12-12T05:59:22Z">
+        <source main="main">https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/00c8902ed2246b0e82e89c3fb7d4f9bcb419276c/Room404%20ReaScripts/Multi%20Action%20Switch/Room404_Multi%20Action%20Switch%20Settings.lua</source>
+        <source main="main" file="Room404_Multi Action Switch 1.lua">https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/00c8902ed2246b0e82e89c3fb7d4f9bcb419276c/Room404%20ReaScripts/Multi%20Action%20Switch/Room404_Multi%20Action%20Switch%201.lua</source>
+        <source main="main" file="Room404_Multi Action Switch 2.lua">https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/00c8902ed2246b0e82e89c3fb7d4f9bcb419276c/Room404%20ReaScripts/Multi%20Action%20Switch/Room404_Multi%20Action%20Switch%202.lua</source>
+        <source main="main" file="Room404_Multi Action Switch 3.lua">https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/00c8902ed2246b0e82e89c3fb7d4f9bcb419276c/Room404%20ReaScripts/Multi%20Action%20Switch/Room404_Multi%20Action%20Switch%203.lua</source>
+        <source main="main" file="Room404_Multi Action Switch 4.lua">https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/00c8902ed2246b0e82e89c3fb7d4f9bcb419276c/Room404%20ReaScripts/Multi%20Action%20Switch/Room404_Multi%20Action%20Switch%204.lua</source>
+        <source file="lib/switch.lua">https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/00c8902ed2246b0e82e89c3fb7d4f9bcb419276c/Room404%20ReaScripts/Multi%20Action%20Switch/lib/switch.lua</source>
+      </version>
+      <version name="1.0.1" author="Minseok Bang" time="2026-12-12T06:06:49Z">
         <source main="main">https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/main/Room404%20ReaScripts/Multi%20Action%20Switch/Room404_Multi%20Action%20Switch%20Settings.lua</source>
         <source main="main" file="Room404_Multi Action Switch 1.lua">https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/main/Room404%20ReaScripts/Multi%20Action%20Switch/Room404_Multi%20Action%20Switch%201.lua</source>
         <source main="main" file="Room404_Multi Action Switch 2.lua">https://raw.githubusercontent.com/Room-No404/Room404-ReaPack/main/Room404%20ReaScripts/Multi%20Action%20Switch/Room404_Multi%20Action%20Switch%202.lua</source>
